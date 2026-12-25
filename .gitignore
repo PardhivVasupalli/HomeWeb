@@ -1,5 +1,7 @@
 /.homeweb-test/
-/dist/
+/dist/*
+!/dist/HomeWeb-Setup.exe
+!/dist/HomeWeb-Uninstall.exe
 /data/*
 !/data/.htaccess
 /storage/*
