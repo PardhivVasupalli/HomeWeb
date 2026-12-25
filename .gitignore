@@ -1,0 +1,9 @@
+/.homeweb-test/
+/dist/
+/data/*
+!/data/.htaccess
+/storage/*
+!/storage/.htaccess
+/config.txt
+*.log
+*.tmp

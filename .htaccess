@@ -1,0 +1,16 @@
+Options -Indexes
+
+# XAMPP/mod_php honours these values. Other PHP handlers skip the block
+# instead of returning a 500 error when this folder is copied to another PC.
+<IfModule php_module>
+    php_value upload_max_filesize 12G
+    php_value post_max_size 12G
+    php_value max_execution_time 0
+    php_value max_input_time -1
+    php_value memory_limit 2048M
+    php_value session.gc_maxlifetime 28800
+</IfModule>
+
+<FilesMatch "^(config|\.user).*\.(php|ini)$">
+    Require all denied
+</FilesMatch>
